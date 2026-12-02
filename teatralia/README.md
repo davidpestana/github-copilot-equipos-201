@@ -27,7 +27,7 @@ make up           # arranca toda la plataforma
 | `services/payments` | Pasarela de pagos emulada |
 | `services/notifier` | Envío de correos desde una cola (BullMQ + Redis) |
 | `packages/ui` | Componentes de la tienda (selector de butacas, carrito, checkout) |
-| `docs/` | Política de devoluciones y backlog de peticiones |
+| `docs/` | Política de devoluciones, backlog y [guía del alta técnica de Club Maera Alta](./docs/alta-evento-club-maera-alta.md) |
 
 ## Datos de ejemplo
 
